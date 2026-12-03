@@ -25,7 +25,7 @@
 
 |  直播时间  |                            主讲人                            |                             主题                             |                      直播/回放观看链接                       |               PPT                |
 | :--------: | :----------------------------------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: | :------------------------------: |
-|  2026.12.01  | 香港科技大学博士生谢中伟 | Cowork 智能体训练的环境从哪里来？CoworkEnv 的环境构建与训练实践 | [YouTube](https://youtu.be/mJCx57tEfU) [Bilibili](https://www.bilibili.com/video/BV1Mo1kzPEGe/) |  |
+|  2026.12.01  | 香港科技大学博士生谢中伟 | Cowork 智能体训练的环境从哪里来？CoworkEnv 的环境构建与训练实践 | [YouTube](https://youtu.be/mJCx57tEfeU) [Bilibili](https://www.bilibili.com/video/BV1Mo1kzPEGe/) |  |
 |  2026.11.28  | 南京大学人工智能学院博士生钱宇阳 | AdaFlash：迈向自演进的投机解码系统 | [YouTube](https://youtu.be/Dg1QOIFU8tc) [Bilibili](https://www.bilibili.com/video/BV1MV19zAEDL) | [link](https://t.zsxq.com/erZIx) |
 |  2026.11.24  | 清华大学交叉信息研究院博士生刘昀泽 | 让机器人检索物理经验：统一视觉、语言与动作的 Robota-Embed | [YouTube](https://youtu.be/PV2Jtfy667Y) [Bilibili](https://www.bilibili.com/video/BV1vPyBzFEHC) |  |
 |  2026.11.21  | 斯坦福大学博士生蒋昕昀 | 当 VLA 一次都做不对：语言如何引导真实世界中的强化学习探索？ | [YouTube](https://youtu.be/8Ielvc2BfE0) [Bilibili](https://www.bilibili.com/video/av117654220180269) |  |

@@ -33,8 +33,8 @@
 |  2026.11.09  | 中国科学院大学与香港城市大学联合培养博士林浩坤 | STEPQuant：面向线性注意力模型的时空感知循环状态量化 | [YouTube](https://youtu.be/akRH7qeL5Bg) [Bilibili](https://www.bilibili.com/video/BV1J7WT67Ewt) |  |
 |  2026.11.05  | 南洋理工大学 MMLab 博士生刘天齐 | 具身世界模型 Ropedia W0：从人类第一人称经验中学习跨本体的移动操作 | [YouTube](https://youtu.be/ePl8M0B9Oi8) [Bilibili](https://www.bilibili.com/video/BV1BR4v6iEXq) | [link](https://t.zsxq.com/u3vVg) |
 |  2026.11.03  | 中国科学院计算技术研究所博士生刘可凡 | ArchNights：给智能体系统造一台机器，从操作系统隐喻到可推导的计算模型 | [YouTube](https://youtu.be/9P1__z93xhM) [Bilibili](https://www.bilibili.com/video/BV1mcx96aE1H) |  |
-|  2026.10.31  | 香港中文大学计算机系 & MMLab 在读博士生崔涛镛 | RSI-Anything：探索通用 RSI 新路径， 世界模型驱动下的递归自我改进 |  |  |
-|  2026.10.29  | 北京大学硕士 Qize Yu | GroundingPI & GroundAnything： 从精准定位到高速感知，探讨具身基模该如何进化 |  |  |
+|  2026.10.31  | 香港中文大学计算机系 & MMLab 在读博士生崔涛镛 | RSI-Anything：探索通用 RSI 新路径， 世界模型驱动下的递归自我改进 | [YouTube](https://youtu.be/m4W53c3YjzA) [Bilibili](https://www.bilibili.com/video/BV1YMxr6uE1v) | [link](https://t.zsxq.com/j5COq) |
+|  2026.10.29  | 北京大学硕士 Qize Yu | GroundingPI & GroundAnything： 从精准定位到高速感知，探讨具身基模该如何进化 | [YouTube](https://youtu.be/0yBrIe_9DIg) [Bilibili](https://www.bilibili.com/video/BV1S6xY65EM8) |  |
 |  2026.10.27  | 香港大学三年级直博生黄炜 | Long-WAM：探索世界动作模型的“记忆” Scaling 与 Infra | [YouTube](https://youtu.be/EOB1BB73ijg) [Bilibili](https://www.bilibili.com/video/BV1pxsd6FEzp) | [link](https://t.zsxq.com/ZFYNC) |
 |  2026.10.24  | 哥伦比亚大学硕士 Python Song | 从 Code-as-Policies 到 EmbodiedRSI：具身智能体的自主学习与自我进化 | [YouTube](https://youtu.be/qxr5m0zAKCc) [Bilibili](https://www.bilibili.com/video/BV1Vxx76zENE) |  |
 |  2026.10.20  | 西安交通大学硕士研究生李佳杰 | RL-Kernel：大模型 RL 后训练中的训推一致性实践 | [YouTube](https://youtu.be/rDly1tgf_cY) [Bilibili](https://www.bilibili.com/video/BV1RAxE6VEyL) |  |
